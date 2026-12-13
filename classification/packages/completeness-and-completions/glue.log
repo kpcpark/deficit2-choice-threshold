@@ -1,0 +1,2 @@
+'XILONAI.FiniteTypeC.readColor_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XILONAI.FiniteTypeC.AtomIso.onPalette_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]

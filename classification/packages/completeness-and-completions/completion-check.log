@@ -1,0 +1,6 @@
+canonical 0 covers 25646 minimal targets with 21038 right lists invariant [(1, 1), (2, 1), (3, 1), (4, 1), (5, 1), (0, 1)]
+canonical 1 covers 25646 minimal targets with 21038 right lists invariant [(1, 1), (0, 1), (3, 1), (4, 1), (5, 1), (2, 1)]
+pendent 0 covers 37431 minimal targets with 21038 right lists invariant [8, 248]
+pendent 1 covers 37431 minimal targets with 21038 right lists invariant [8, 248]
+isolated 0 covers 54336 minimal targets with 21038 right lists invariant [8, 248]
+isolated 1 covers 54336 minimal targets with 21038 right lists invariant [8, 248]

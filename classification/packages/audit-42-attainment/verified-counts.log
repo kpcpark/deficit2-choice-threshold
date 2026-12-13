@@ -1,0 +1,6 @@
+XILONAI.LowCollision.type_C_at_threshold_above18: 8 native, 3 standard, no sorryAx
+XILONAI.FiniteTypeC.type_C_at_threshold_all: 42 native, 3 standard, no sorryAx
+XILONAI.FiniteTypeC.type_C_strict_outside_attaining: 42 native, 3 standard, no sorryAx
+XILONAI.Transversals.canonical_optimal: 0 native, 3 standard, no sorryAx
+XILONAI.Transversals.e1RightFamily_optimal: 0 native, 3 standard, no sorryAx
+XILONAI.Transversals.e2RightFamily_optimal: 0 native, 3 standard, no sorryAx

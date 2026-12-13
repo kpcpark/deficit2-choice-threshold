@@ -1,0 +1,1 @@
+'XILONAI.FiniteTypeC.signature_eq_iff_baseAtomIso' depends on axioms: [propext, Classical.choice, Quot.sound]

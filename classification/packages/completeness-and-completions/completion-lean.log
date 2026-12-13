@@ -1,0 +1,1 @@
+'XILONAI.Completions.canonical_directions_not_conjugate' depends on axioms: [propext, Quot.sound]
