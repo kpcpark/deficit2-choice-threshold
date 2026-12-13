@@ -1,0 +1,2 @@
+OK: 13 supports, 41 minimal covers, by size {2: 18, 3: 22, 4: 1}
+PASS: Python cross-check rejects a missing minimal cover.

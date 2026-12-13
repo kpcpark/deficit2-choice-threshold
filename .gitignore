@@ -1,0 +1,19 @@
+# Lake / Lean build artifacts
+.lake/
+lean/.lake/
+lean/.proof/
+reviewer/.review-olean/
+reviewer/.review-run/
+*.olean
+*.ilean
+*.c
+*.o
+*.trace
+lean-replay.log
+lean/*.log
+
+# Python / OS caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

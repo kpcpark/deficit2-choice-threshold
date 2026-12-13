@@ -1,0 +1,6 @@
+WAIT: final build with original Type S, C16 shards
+AUDIT-OK XILONAI.DeficitFocus.graph_optimality_8_1 axioms=111
+AUDIT-OK XILONAI.DeficitFocus.published_conjecture_8_1 axioms=111
+AUDIT-OK XILONAI.Reviewer.exact_edge_boundary axioms=111
+PASS: wrong value rejected; foreign axiom rejected; axiom lock matched.
+SHARDED CLEAN REVIEW PASS

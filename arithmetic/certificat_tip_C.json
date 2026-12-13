@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "scale": 100000000,
+  "domains": [
+    {
+      "s": 18,
+      "masa_de_pornire": "5/9",
+      "prag_delta": "3/4",
+      "castig_copii_min": 1469526,
+      "castig_bloc_min": 1464336,
+      "cat_este_necesar_max": 1404832,
+      "minim_prod_interior": 195
+    },
+    {
+      "s": 19,
+      "masa_de_pornire": "11/19",
+      "prag_delta": "3/4",
+      "castig_copii_min": 1469526,
+      "castig_bloc_min": 1560774,
+      "cat_este_necesar_max": 1324753,
+      "minim_prod_interior": 210
+    },
+    {
+      "s": 20,
+      "masa_de_pornire": "11/20",
+      "prag_delta": "3/4",
+      "castig_copii_min": 1469526,
+      "castig_bloc_min": 1441234,
+      "cat_este_necesar_max": 1253315,
+      "minim_prod_interior": 240
+    },
+    {
+      "s": 21,
+      "masa_de_pornire": "4/7",
+      "prag_delta": "3/4",
+      "castig_copii_min": 1469526,
+      "castig_bloc_min": 1529955,
+      "cat_este_necesar_max": 1189190,
+      "minim_prod_interior": 270
+    },
+    {
+      "s": 22,
+      "masa_de_pornire": "6/11",
+      "prag_delta": "3/4",
+      "castig_copii_min": 1469526,
+      "castig_bloc_min": 1422294,
+      "cat_este_necesar_max": 1131310,
+      "minim_prod_interior": 304
+    },
+    {
+      "s": 23,
+      "masa_de_pornire": "517/1000",
+      "prag_delta": "3/4",
+      "castig_copii_min": 1469526,
+      "castig_bloc_min": 1303347,
+      "cat_este_necesar_max": 1110709,
+      "minim_prod_interior": null
+    }
+  ]
+}

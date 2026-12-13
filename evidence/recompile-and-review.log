@@ -1,0 +1,40 @@
+Release 1fcac7bb73def34f3dc8f0686562cb9a74dfa60a178fc805462fa77f32e02c31; Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+294 modules, 465 local imports, maximum dependency depth 110
+Changed: ['FiniteSAllMono', 'FiniteSInventory', 'FiniteTWeightExact']. Invalidated: 16. Reused: 278.
+START FiniteTWeightExact
+START FiniteSInventory
+OK 279/294 FiniteSInventory 11.3s
+START FiniteSScale
+OK 280/294 FiniteSScale 2.5s
+START FiniteSPadded
+OK 281/294 FiniteSPadded 4.4s
+START FiniteSCombine
+OK 282/294 FiniteSCombine 2.3s
+START FiniteSAllMono
+OK 283/294 FiniteTWeightExact 22.2s
+START FiniteTTriangleCounts
+OK 284/294 FiniteSAllMono 3.0s
+OK 285/294 FiniteTTriangleCounts 4.7s
+START FiniteTCentered
+OK 286/294 FiniteTCentered 4.2s
+START FiniteTGraph
+OK 287/294 FiniteTGraph 3.4s
+START DeficitFocus
+START FiniteTAll
+OK 288/294 FiniteTAll 2.2s
+OK 289/294 DeficitFocus 5.0s
+START CanonicalGraphC
+OK 290/294 CanonicalGraphC 3.9s
+START CanonicalGlobalLower
+START CanonicalGlobalUpper
+OK 291/294 CanonicalGlobalLower 2.8s
+OK 292/294 CanonicalGlobalUpper 3.6s
+START CanonicalThreshold81
+OK 293/294 CanonicalThreshold81 2.8s
+START CanonicalGraphCriterion
+OK 294/294 CanonicalGraphCriterion 2.9s
+COMPLETE 294/294
+AUDIT-OK XILONAI.DeficitFocus.graph_optimality_8_1 axioms=75
+AUDIT-OK XILONAI.DeficitFocus.published_conjecture_8_1 axioms=75
+AUDIT-OK XILONAI.Reviewer.exact_edge_boundary axioms=75
+PASS: wrong value rejected; foreign axiom rejected; axiom lock matched.
