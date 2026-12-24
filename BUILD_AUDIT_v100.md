@@ -1,6 +1,8 @@
 # Clean From-Source Build & Axiom Audit Log (`BUILD_AUDIT_v100.md`)
 
-> **Pre-Release Notice:** Private joint working repository (`https://github.com/kpcpark/deficit2-choice-threshold.git`, branch `main`). Not public and not tagged `v1.0.0` pending coauthor reproduction and sign-off.
+> **Release Status Note (`v1.0.0`, 2026-12-24):** Following coauthor sign-off (`2026-12-23`), branch `classification-audit` (`14d7f48`) was merged into `main` for the public `v1.0.0` archival release (`294` baseline modules + `11` Type C classification modules matching Table 4 of the joint manuscript). All `294` baseline Lean modules, `reviewer/AXIOMS-LOCK.txt`, `lean/SHA256SUMS.txt` (`294/294`), and root `SHA256SUMS.txt` (`327/327`) remain byte-for-byte identical to the audited `2026-12-14` baseline record preserved below.
+
+> **Historical Pre-Release Notice (2026-12-14):** Private joint working repository (`https://github.com/kpcpark/deficit2-choice-threshold.git`, branch `main`). Not public and not tagged `v1.0.0` pending coauthor reproduction and sign-off.
 
 ## 1. Audited Commit, Provenance & Toolchain Pin
 
@@ -39,7 +41,7 @@
 
 ```powershell
 # 1. Fetch prebuilt Mathlib4 cache for pinned commit 0df444a360eaa60ab8c11dca51a86af692955474
-Set-Location C:\Users\pc\Downloads\deficit2-choice-threshold\lean
+Set-Location <repo-root>\lean
 lean --version
 lake --version
 lake exe cache get

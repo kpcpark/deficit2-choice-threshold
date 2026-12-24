@@ -1,0 +1,36 @@
+Licensing Notice for `deficit2-choice-threshold` (v1.0.0)
+=========================================================
+
+This joint archival repository integrates formally verified Lean 4 modules,
+certificates, review harnesses, and audit logs from multiple upstream sources.
+
+1. Combined Archival Release & XILONAI Components — CC BY 4.0
+-------------------------------------------------------------
+Except where otherwise noted below, this archival package and the XILONAI
+components originating from Zenodo record 10.5281/zenodo.25126731 (Zagor Calin,
+XILONAI Research Project) and the merged classification packages under
+`classification/` are made available under the Creative Commons Attribution 4.0
+International License (CC BY 4.0):
+
+  Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+  Full legal code:        https://creativecommons.org/licenses/by/4.0/legalcode
+
+Changes made to the upstream frozen review package 10.5281/zenodo.25126731 are
+documented in `README.md`, `BUILD_AUDIT_v100.md`, and `CLASSIFICATION_AUDIT.md`
+(restoration of the nine pure-kernel `BipartiteChoice` Type S proofs, merge of
+the strengthened `Omega_S` residual theorems, synchronization of
+`reviewer/AXIOMS-LOCK.txt` and checksum manifests, and addition of the 11
+audited Type C classification modules under `classification/`).
+
+2. `lean/BipartiteChoice/` Modules — MIT License
+------------------------------------------------
+The Type T and Type S formalization modules under `lean/BipartiteChoice/`
+originating from `kpcpark/bipartite-choice-threshold` (Yoon-Jong Lee,
+10.5281/zenodo.24837339) remain licensed under the MIT License; the full
+copyright and license text is preserved verbatim in `lean/LICENSE-Lee-MIT`.
+
+3. Mathlib4 Dependency — Apache License 2.0
+-------------------------------------------
+The pinned Mathlib4 dependency (`0df444a360eaa60ab8c11dca51a86af692955474`) is
+licensed under the Apache License, Version 2.0; the full license text is
+preserved verbatim in `lean/LICENSE-Mathlib-Apache`.

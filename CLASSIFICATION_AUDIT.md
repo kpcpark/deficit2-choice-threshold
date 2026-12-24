@@ -1,6 +1,8 @@
 # Independent Classification & Strictness Audit (`CLASSIFICATION_AUDIT.md`)
 
-> **Branch Notice:** Experimental audit branch `classification-audit` branched from verified `main` HEAD `e500e57ead838d5855d1f08f97194d4fde2cc062` (source tree `12ee66894d7c8d4a229172dc30dd4a95d0e04f27`). Branch `main` remains untouched as the clean 63-`native_decide` `v1.0.0` threshold candidate; zero files inside `lean/`, `reviewer/`, or `SHA256SUMS.txt` were modified on this branch.
+> **Release Status Note (`v1.0.0`, 2026-12-24):** Following coauthor sign-off (`2026-12-23`), branch `classification-audit` (`14d7f48`) was merged cleanly into `main` for the public `v1.0.0` archival release (`294` baseline modules + `11` audited Type C classification modules matching Table 4 of the joint manuscript). All `11` modules under `classification/lean/` and all three provenance packages under `classification/packages/` (`14/14`, `6/6`, `20/20` SHA-256 verified) remain byte-for-byte identical to the audited `2026-12-14` record preserved below. The extended 9,505-module `Audit31` follow-up package is deferred to a separate unscheduled `v1.1.0` release.
+
+> **Historical Branch Notice (2026-12-14):** Experimental audit branch `classification-audit` branched from verified `main` HEAD `e500e57ead838d5855d1f08f97194d4fde2cc062` (source tree `12ee66894d7c8d4a229172dc30dd4a95d0e04f27`). Branch `main` remains untouched as the clean 63-`native_decide` `v1.0.0` threshold candidate; zero files inside `lean/`, `reviewer/`, or `SHA256SUMS.txt` were modified on this branch.
 
 ---
 
@@ -13,7 +15,7 @@
 - **Mathlib Pin:** `0df444a360eaa60ab8c11dca51a86af692955474` (reused prebuilt `lean/.lake/` cache and `294` verified base `.olean`s in `lean/.proof/` read-only; all `11` additive classification modules compiled serially into isolated gitignored `lean/.proof/classification/` with Windows `;`-delimited `LEAN_PATH`).
 - **Source Archives Audited (from XILONAI / Zagor Calin, 2026-12-12):**
 
-| Archive Filename | Size | Archive SHA-256 | Internal `SHA256SUMS.txt` | Security Gates 2–3 | Unpacked Provenance Dir |
+| Archive Filename | Size | Archive SHA-256 | Internal `SHA256SUMS.txt` | Archive Safety Checks | Unpacked Provenance Dir |
 | :--- | ---: | :--- | :--- | :--- | :--- |
 | `XILONAI-audit-42-si-atingere-trei-profiluri.zip` | `31,299 B` | `93c8797ac4d6546485a7bbe8b952176fb97ae8d65c1261efb3fc13550fea3017` | `14/14 OK` | Defender `0` threats · ZIP `0` issues · RCE `0` hits | `classification/packages/audit-42-attainment/` |
 | `XILONAI-semnaturi-extremale-Lean.zip` | `9,636 B` | `de8e2550f9f829f16f689789159ec6daf5a4e5ffb588523d79625eacae413f23` | `6/6 OK` | Defender `0` threats · ZIP `0` issues · RCE `0` hits | `classification/packages/extremal-signatures/` |
@@ -112,7 +114,7 @@ Direct inspection of `main` alongside `classification/lean/` confirms that **eve
 1. **Global `Fin (s+2) → Finset α` classification wrapper:** `type_C_strict_outside_attaining` and `signature_eq_iff_basePaletteIso_at_threshold` are proved on Type C inputs `(B, A, D)`; wiring them together with `focus_on_connected` + strict Type S/T into a single top-level theorem over arbitrary uniform `F : Fin (s+2) → Finset α` with `tau F >= s` has not yet been authored (all building blocks already prove strict `<`).
 2. **Concrete model instantiation lemmas:** `canonical_optimal`, `e1RightFamily_optimal`, and `e2RightFamily_optimal` prove `S.card = U m` for any abstract structure satisfying their profile hypotheses (`0` `native_decide`); constructing the explicit `(j, k)` + `{α, δ}` concrete instances and discharging those hypotheses is presented mathematically in `RAPORT.md` §3 rather than as extra Lean defs.
 3. **Intrinsic centre-vs-block identification:** `BasePaletteIso` maps blocks to blocks and `{A, D}` to `{A', D'}` (allowing swap). The degree argument (`deg(centre) >= s-1 >= 5 > 2 >= deg(block)` in the intersection graph, ruling out any isomorphism mixing centres with blocks) is proved in prose in `RAPORT-COMPLETITUDINE.md`, not in Lean.
-4. **Equivalence to Allagan et al.'s three families:** Pending the explicit definitions from Professor Allagan's manuscript draft.
+4. **Equivalence to Allagan et al.'s three families:** Pending the explicit definitions from Professor Allagan's manuscript draft *(v1.0.0 update, 2026-12-24: now proved in prose as Theorem 1.2 of the companion joint manuscript for the explicit families `X_0`, `X_1`, `X_2` of Definition 5.2; remains mathematical prose rather than formalized in Lean in `v1.0.0`)*.
 
 ---
 
